@@ -1,3 +1,4 @@
+# MVP's
 ## Products
 * Users should be able to view all Products.
 * Users should be able to create a Product.
@@ -21,11 +22,12 @@
 * Users should be able to favorite products.
 * Users should be able to delete products from their favorites.
 
-## Bonus: Search
+# Bonus Features
+## Search
 * Users should be able to search for Products.
 * Users should be able to view the results of their search.
 
-## Bonus: Past Orders/Reorder
+## Past Orders/Reorder
 * Users should be able to view their past orders.
 * Users should be able to reorder any of their past orders.
 
