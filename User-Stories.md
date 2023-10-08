@@ -76,12 +76,6 @@
 
 --------------
 
-# Users
-*I want to be able to create a new account so I can start selling pet craft products.
-*I want to be able to view all pet craft products.
-*I want to be able to edit the craft products I am selling.
-*I want to be able to delete the products I am selling.
-
 # Reviews
 * C: I want to be able to to create a review for a product.
 * R: I want to be able to view all reviews on a product.
