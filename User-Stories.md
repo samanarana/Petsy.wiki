@@ -37,8 +37,46 @@
       * So that I can easily log out to keep my information secure.
 
 
-
 # Products
+
+## Create Products
+
+* As a logged in user, I want to be able to post new products.
+  * When I'm on the `/new-product` page:
+    * I can create and submit a new product.
+      * So that I can offer my product for sale on Petsy.
+
+## View Products
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the highlighted products.
+  * When I'm on the `/products` page:
+    * I can view the products available categorized sensibly.
+      * So that I can browse and easily determine potential purchases of available products.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific product and its associated reviews.
+  * When I'm on the `/products/:id` page:
+    * I can view the details of the product, as well as the associated reviews.
+      *So that I can make better buying decisions and feel more empowered with my purchasing decisions
+
+## Updating Products
+
+* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the product on its product page.
+  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
+    * I can click "Edit" to make permanent changes to products I have posted.
+      * So that I can fix any errors I make in my product's details.
+
+## Deleting Products
+
+* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product on its product page.
+  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
+    * I can click "Delete" to permanently delete a product I have posted.
+      * So that a user can easily delete any products that are no longer available for sale.
+
+
+
+--------------
+
+# Users
 *I want to be able to create a new account so I can start selling pet craft products.
 *I want to be able to view all pet craft products.
 *I want to be able to edit the craft products I am selling.
@@ -53,11 +91,8 @@
 ## Shopping Cart
 * C: I want to be able to add products to my shopping cart.
 * R: I want to be able to view all products in my cart. 
-* U: I want to be able to be able to perform a "tranaction" to complete my purchase.
+* U: I want to be able to be able to perform a "transaction" to complete my purchase.
 * D: I want to be able to remove products from my shopping cart.
-
-# Favorites
-* C
 
 
 
