@@ -3,12 +3,12 @@
 ## Users
 
 ### **Sign Up**
-- **Scenario:** As an unregistered user, I want to sign up for the website using a registration form.
-  - **Given:** I am on the `/signup` page.
-    - **Then:** I expect to provide my email, username, and password via a well-organized form.
-    - **Then:** Upon successful registration, the site should automatically log me in.
-  - **Given:** I provide incorrect data.
-    - **Then:** The site should highlight the validation issues while retaining the valid information, excluding my password.
+- **Scenario:** As an unregistered user, I want to register using a form.
+  - **Given:** I'm on the `/signup` page.
+    - **Then:** I should provide my email, username, and password in a structured form.
+    - **Then:** After successful registration, I should be logged in automatically.
+  - **Given:** I provide invalid data.
+    - **Then:** The system should display validation errors and retain all correct fields, except the password.
 
 ### **Log In**
 - **Scenario:** As a registered user, I want to log in using my credentials.
@@ -55,9 +55,10 @@
 ## Reviews
 
 ### **Create Reviews**
-- **Scenario:** As an authenticated user, I want to post product reviews.
-  - **Given:** I am on the `/products/:productId` page.
-    - **Then:** I should be able to compose and submit product feedback.
+- **Scenario:** As an authenticated user, I want to review products.
+  - **Given:** I'm on the `/products/:productId` page.
+    - **Then:** I should be able to compose a review and submit it.
+    - **Then:** I should see a visual confirmation upon successful submission.
 
 ### **View Reviews**
 - **Scenario:** As any user, I want to read recent product reviews.
@@ -85,25 +86,25 @@
 ### **Add Products to Cart**
 - **Scenario:** As a user, I want to add products to my shopping cart.
   - **Given:** I am viewing a product.
-    - **Then:** I should have an option to add the product to my cart.
-  - **Given:** I have added a product to my cart.
-    - **Then:** I should receive feedback that the product has been successfully added.
+    - **Then:** There should be a clear option to add this product to my cart.
+  - **Given:** I've added a product to my cart.
+    - **Then:** I should see a visual confirmation of the addition.
 
 ### **Remove Products from Cart**
 - **Scenario:** As a user, I want to remove products from my shopping cart.
   - **Given:** I am on the `/users/carts/:cartId` page.
     - **Then:** Next to each product in my cart, there should be an option to remove it.
   - **Given:** I choose to remove a product from my cart.
-    - **Then:** The product should be removed, and I should receive feedback on the successful removal.
+    - **Then:** The product should be removed, and I should receive visual feedback on the successful removal.
 
 ### **Complete Transaction**
 - **Scenario:** As a user, I want to complete a transaction and purchase the products in my shopping cart.
   - **Given:** I am on the `/users/carts/:cartId` page.
-    - **Then:** I should see an option to "Complete Purchase" or similar.
+    - **Then:** I should see an option to "Complete Purchase" or a similar call to action.
   - **Given:** I choose to complete the purchase.
     - **Then:** I should be prompted to provide payment and delivery details.
   - **Given:** I have provided necessary details and confirmed the transaction.
-    - **Then:** I should receive feedback on the successful transaction and be given a summary of my purchase.
+    - **Then:** I should receive a visual confirmation of the successful transaction and be shown a summary of my purchase.
 
 ## Favorites
 
@@ -115,14 +116,13 @@
 ### **Favorite a Product**
 - **Scenario:** As a user, I want to add products to my favorites.
   - **Given:** I am viewing a product.
-    - **Then:** I should have an option to mark the product as a favorite.
-  - **Given:** I have marked a product as a favorite.
+    - **Then:** There should be a clear option to mark this product as a favorite.
+  - **Given:** I've marked a product as a favorite.
     - **Then:** The product should appear in my favorites list when I visit the `/users/:userId/favorites` page.
 
 ### **Remove Products from Favorites**
-- **Scenario:** As a user, I want to remove products from my favorites
+- **Scenario:** As a user, I want to remove products from my favorites.
   - **Given:** I am on the `/users/:userId/favorites` page.
     - **Then:** Next to each favorite product, there should be an option to remove it from my favorites.
   - **Given:** I choose to remove a product from my favorites.
-    - **Then:** The product should be removed, and I should receive feedback on the successful removal.
-
+    - **Then:** The product should be removed, and I should receive visual feedback on the successful removal.
