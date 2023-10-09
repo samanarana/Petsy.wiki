@@ -1,34 +1,44 @@
-# MVP's
-## Products
-* Users should be able to view all Products.
-* Users should be able to create a Product.
-* Users should be able to update their Product(s).
-* Users should be able to delete their Product(s).
+# MVP List
 
-## Reviews
-* Users should be able to view all reviews on a Product.
-* Users should be able to create a review for a Product.
-* Users should be able to update their review for a Product.
-* Users should be able to delete their review from a Product.
+**Petsy**, a platform for raccoon's to sell their finger-paintings, and other pet related art projects. 
 
-## Shopping Cart
-* Users should be able to view all products added to their cart.
-* Users should be able to add products to their shopping cart.
-* Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
+## 1. User Authentication
 
-## Favorites
-* Users should be able to view all of their favorite products.
-* Users should be able to favorite products.
-* Users should be able to delete products from their favorites.
+* **Sign Up**: Unregistered users can create a new account, providing email, username, and password.
+* **Log In**: Registered users can log in using their credentials.
+* **Demo User**: An easily accessible "Demo User" feature allows unregistered users to explore the site.
+* **Log Out**: Authenticated users can conveniently log out from any page.
 
-# Bonus Features
-## Search
-* Users should be able to search for Products.
-* Users should be able to view the results of their search.
+## 2. Products
 
-## Past Orders/Reorder
-* Users should be able to view their past orders.
-* Users should be able to reorder any of their past orders.
+* **View Products**:
+  * All users can browse through products, organized in logical categories.
+  * Product details, alongside user reviews, are accessible.
+* **Manage Products (For Authenticated Users)**:
+  * Create new product listings.
+  * Edit existing product listings.
+  * Delete their own product listings.
 
+## 3. Reviews
 
+* **View Reviews**:
+  * All users can see product reviews and associated seller responses.
+* **Manage Reviews (For Authenticated Users)**:
+  * Post new reviews for products.
+  * Edit their own reviews.
+  * Delete their own reviews.
+
+## 4. Shopping Cart (For Authenticated Users)
+
+* **View Cart**: Users can see all the products added to their cart.
+* **Manage Cart**:
+  * Add products to the shopping cart.
+  * Remove products from the cart.
+  * Complete a transaction, including providing payment and delivery details.
+
+## 5. Favorites (For Authenticated Users)
+
+* **View Favorites**: Users can see a curated list of their favorite products.
+* **Manage Favorites**:
+  * Mark products as favorites.
+  * Remove products from their favorites list.
