@@ -1,92 +1,76 @@
-# Users
+# User Stories
 
-## Sign Up
+## Users
 
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+### **Sign Up**
+- **Scenario:** As an unregistered user, I want to sign up for the website using a registration form.
+  - **Given:** I am on the `/signup` page.
+    - **Then:** I expect to provide my email, username, and password via a well-organized form.
+    - **Then:** Upon successful registration, the site should automatically log me in.
+  - **Given:** I provide incorrect data.
+    - **Then:** The site should highlight the validation issues while retaining the valid information, excluding my password.
 
-## Log in
+### **Log In**
+- **Scenario:** As a registered user, I want to log in using my credentials.
+  - **Given:** I am on the `/login` page.
+    - **Then:** I expect to input my email and password through an intuitive form.
+    - **Then:** Upon successful login, I should gain immediate access to the site.
+  - **Given:** I provide incorrect login data.
+    - **Then:** The site should notify me of the errors while preserving the correct input, apart from my password.
 
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+### **Demo User**
+- **Scenario:** As an unregistered user, I want an easily accessible "Demo User" button.
+  - **Given:** I am on the `/signup` or `/login` pages.
+    - **Then:** The "Demo User" option should grant me regular user access.
 
-## Demo User
+### **Log Out**
+- **Scenario:** As an authenticated user, I want a conspicuous logout option.
+  - **Given:** I am on any site page.
+    - **Then:** Logging out should redirect me to a recent activity display page.
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+## Products
 
-## Log Out
+### **Create Products**
+- **Scenario:** As an authenticated user, I want to list new products.
+  - **Given:** I am on the `/new-product` page.
+    - **Then:** I should be able to define and submit a new product listing.
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+### **View Products**
+- **Scenario:** As any user, I want to browse products.
+  - **Given:** I am on the `/products` page.
+    - **Then:** Products should be displayed in logical categories.
+  - **Given:** I am on the `/products/:id` page.
+    - **Then:** I should view detailed product specifications and its reviews.
 
+### **Update Products**
+- **Scenario:** As an authenticated user, I want to modify product listings.
+  - **Given:** I am on the `/products/:id` or `/users/:id/products` pages.
+    - **Then:** An "Edit" option should facilitate product updates.
 
-# Products
+### **Delete Products**
+- **Scenario:** As an authenticated user, I want to remove product listings.
+  - **Given:** I am on the `/products/:id` or `/users/:id/products` pages.
+    - **Then:** A "Delete" option should permanently eliminate my product listing.
 
-## Create Products
+## Reviews
 
-* As a logged in user, I want to be able to post new products.
-  * When I'm on the `/new-product` page:
-    * I can create and submit a new product.
-      * So that I can offer my product for sale on Petsy.
+### **Create Reviews**
+- **Scenario:** As an authenticated user, I want to post product reviews.
+  - **Given:** I am on the `/products/:productId` page.
+    - **Then:** I should be able to compose and submit product feedback.
 
-## View Products
+### **View Reviews**
+- **Scenario:** As any user, I want to read recent product reviews.
+  - **Given:** I am on the `/products/:productId` page.
+    - **Then:** The most current reviews should be displayed.
+    - **Then:** Specific review content and any seller responses should be visible.
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the highlighted products.
-  * When I'm on the `/products` page:
-    * I can view the products available categorized sensibly.
-      * So that I can browse and easily determine potential purchases of available products.
+### **Update Reviews**
+- **Scenario:** As an authenticated user, I want to edit my reviews.
+  - **Given:** I am on the `/users/reviews` or `/products/:productId` pages.
+    - **Then:** An "Edit" option should allow me to modify reviews.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific product and its associated reviews.
-  * When I'm on the `/products/:id` page:
-    * I can view the details of the product, as well as the associated reviews.
-      *So that I can make better buying decisions and feel more empowered with my purchasing decisions
-
-## Updating Products
-
-* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the product on its product page.
-  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
-    * I can click "Edit" to make permanent changes to products I have posted.
-      * So that I can fix any errors I make in my product's details.
-
-## Deleting Products
-
-* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product on its product page.
-  * When I'm on the `/products/:id`, or `/users/:id/products` pages:
-    * I can click "Delete" to permanently delete a product I have posted.
-      * So that a user can easily delete any products that are no longer available for sale.
-
-
-
---------------
-
-# Reviews
-* C: I want to be able to to create a review for a product.
-* R: I want to be able to view all reviews on a product.
-* U: I want to be able to update a review on a product.
-* D: I want to be able to delete a review I have left.
-
-## Shopping Cart
-* C: I want to be able to add products to my shopping cart.
-* R: I want to be able to view all products in my cart. 
-* U: I want to be able to be able to perform a "transaction" to complete my purchase.
-* D: I want to be able to remove products from my shopping cart.
-
-
-
+### **Delete Reviews**
+- **Scenario:** As an authenticated user, I want to remove my reviews.
+  - **Given:** I am on the `/users/reviews` or `/products/:productId` pages.
+    - **Then:** A "Delete" option should let me permanently erase a review.
