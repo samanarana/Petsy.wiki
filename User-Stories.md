@@ -74,3 +74,55 @@
 - **Scenario:** As an authenticated user, I want to remove my reviews.
   - **Given:** I am on the `/users/reviews` or `/products/:productId` pages.
     - **Then:** A "Delete" option should let me permanently erase a review.
+
+## Shopping Cart
+
+### **View Cart Contents**
+- **Scenario:** As a user, I want to view all products in my shopping cart.
+  - **Given:** I am on the `/users/carts/:cartId` page.
+    - **Then:** I should see a list of all products I've added to my cart, with their details.
+
+### **Add Products to Cart**
+- **Scenario:** As a user, I want to add products to my shopping cart.
+  - **Given:** I am viewing a product.
+    - **Then:** I should have an option to add the product to my cart.
+  - **Given:** I have added a product to my cart.
+    - **Then:** I should receive feedback that the product has been successfully added.
+
+### **Remove Products from Cart**
+- **Scenario:** As a user, I want to remove products from my shopping cart.
+  - **Given:** I am on the `/users/carts/:cartId` page.
+    - **Then:** Next to each product in my cart, there should be an option to remove it.
+  - **Given:** I choose to remove a product from my cart.
+    - **Then:** The product should be removed, and I should receive feedback on the successful removal.
+
+### **Complete Transaction**
+- **Scenario:** As a user, I want to complete a transaction and purchase the products in my shopping cart.
+  - **Given:** I am on the `/users/carts/:cartId` page.
+    - **Then:** I should see an option to "Complete Purchase" or similar.
+  - **Given:** I choose to complete the purchase.
+    - **Then:** I should be prompted to provide payment and delivery details.
+  - **Given:** I have provided necessary details and confirmed the transaction.
+    - **Then:** I should receive feedback on the successful transaction and be given a summary of my purchase.
+
+## Favorites
+
+### **View Favorite Products**
+- **Scenario:** As a user, I want to view all my favorite products.
+  - **Given:** I am on the `/users/:userId/favorites` page.
+    - **Then:** I should see a list of all products I've marked as favorites.
+
+### **Favorite a Product**
+- **Scenario:** As a user, I want to add products to my favorites.
+  - **Given:** I am viewing a product.
+    - **Then:** I should have an option to mark the product as a favorite.
+  - **Given:** I have marked a product as a favorite.
+    - **Then:** The product should appear in my favorites list when I visit the `/users/:userId/favorites` page.
+
+### **Remove Products from Favorites**
+- **Scenario:** As a user, I want to remove products from my favorites
+  - **Given:** I am on the `/users/:userId/favorites` page.
+    - **Then:** Next to each favorite product, there should be an option to remove it from my favorites.
+  - **Given:** I choose to remove a product from my favorites.
+    - **Then:** The product should be removed, and I should receive feedback on the successful removal.
+
