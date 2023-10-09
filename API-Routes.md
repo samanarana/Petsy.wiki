@@ -10,8 +10,8 @@
 - `GET /signup`: Display the sign-up page.
 - `POST /signup`: Submit new user data and register the user.
 
-### **Demo Account** (Optional)
-- `POST /demo-login`: Authenticate and log in as a demo user.
+### **Demo Account**
+- `POST /login`: Authenticate and log in as a demo user.
 
 ## Products
 
