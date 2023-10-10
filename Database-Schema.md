@@ -49,11 +49,11 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | cartItems   | integer   | not null, foreign key |
-| userID      | integer   | not null, foreign key |
+| userId      | integer   | not null, foreign key |
 | status      | string    | not null              |
 
 * `cartItems` references `CartItems` table
-* `userID` references `Users` table
+* `userId` references `Users` table
 
 ## `CartItems`
 
