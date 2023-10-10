@@ -1,3 +1,5 @@
+https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
+
 ## `Users`
 
 | column name     | data type | details                     |
