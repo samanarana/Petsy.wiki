@@ -3,11 +3,12 @@
 ## Auth/Users
 
 ### **Login**
-- `GET /login`: Display the login page.
 - `POST /login`: Submit login credentials and authenticate the user.
 
+### **User**
+- `GET /session`: Get the current users information.
+
 ### **Sign Up**
-- `GET /signup`: Display the sign-up page.
 - `POST /signup`: Submit new user data and register the user.
 
 ### **Demo Account**
