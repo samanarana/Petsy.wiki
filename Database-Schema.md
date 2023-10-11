@@ -6,8 +6,6 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 |-----------------|-----------|-----------------------------|
 | id              | integer   | not null, primary key       |
 | username        | string    | not null, unique            |
-| firstName       | string    | not null                    |
-| lastName        | string    | not null                    |
 | email           | string    | not null, unique            |
 | hashedPassword  | string    | not null                    |
 
