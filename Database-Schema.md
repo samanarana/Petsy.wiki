@@ -5,12 +5,11 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 | column name     | data type | details                     |
 |-----------------|-----------|-----------------------------|
 | id              | integer   | not null, primary key       |
+| username        | string    | not null, unique            |
 | firstName       | string    | not null                    |
 | lastName        | string    | not null                    |
 | email           | string    | not null, unique            |
 | hashedPassword  | string    | not null                    |
-| dateCreated     | datetime  | not null                    |
-| dateUpdated     | datetime  | not null                    |
 
 ## `Products`
 
@@ -22,9 +21,6 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 | description   | string    | not null              |
 | price         | float     | not null              |
 | imgUrl        | string    | not null              |
-| isFavorite    | boolean   | default: false        |
-| dateCreated   | datetime  | not null              |
-| dateUpdated   | datetime  | not null              |
 
 * `userId` references `Users` table
 
@@ -38,34 +34,32 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 | description   | string    | not null              |
 | rating        | integer   | default: null         |
 | dateCreated   | datetime  | not null              |
-| dateUpdated   | datetime  | not null              |
 
 * `userId` references `Users` table
 * `productId` references `Products` table
-
-## `Carts`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| cartItems   | integer   | not null, foreign key |
-| userId      | integer   | not null, foreign key |
-| status      | string    | not null              |
-
-* `cartItems` references `CartItems` table
-* `userId` references `Users` table
 
 ## `CartItems`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| cartId      | integer   | foreign key           |
+| userId      | integer   | not null, foreign key |
 | productId   | integer   | not null, foreign key |
 | quantity    | integer   | default: 1            |
 | price       | float     | not null              |
 
-* `cartId` references `Carts` table
+* `userId` references `Users` table
+* `productId` references `Products` table
+
+## `Favorites`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| productId   | integer   | not null, foreign key |
+
+* `userId` references `Users` table
 * `productId` references `Products` table
 
 ## `Orders`
@@ -74,7 +68,6 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 |------------------|-----------|---------------------------|
 | id               | integer   | not null, primary key     |
 | userId           | integer   | not null, foreign key     |
-| cartId           | integer   | not null, foreign key     |
 | orderDate        | datetime  | not null, default         |
 | totalPrice       | float     | default: 0                |
 | shippingAddress  | string    | not null                  |
@@ -83,4 +76,15 @@ https://dbdiagram.io/d/PETSY-652070cdffbf5169f03406e3
 | orderStatus      | string    | default: "pending"        |
 
 * `userId` references `Users` table
-* `cartId` references `Carts` table
+
+## `OrderItems`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| orderId     | integer   | not null, foreign key |
+| productId   | integer   | not null, foreign key |
+
+* `orderId` references `Orders` table
+* `productId` references `Products` table
+
